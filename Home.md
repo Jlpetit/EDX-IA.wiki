@@ -1,6 +1,6 @@
 Premiere page du wiki
 
-Mon projet
+[Mon projet](MonProjet)
 
 La ou j'en suis
 
